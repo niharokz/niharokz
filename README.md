@@ -1,35 +1,39 @@
 ```text
 nihar@nimory:~$ whoami
-
-███╗   ██╗██╗██╗  ██╗ █████╗ ██████╗
-████╗  ██║██║██║  ██║██╔══██╗██╔══██╗
-██╔██╗ ██║██║███████║███████║██████╔╝
-██║╚██╗██║██║██╔══██║██╔══██║██╔══██╗
-██║ ╚████║██║██║  ██║██║  ██║██║  ██║
-╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
-
-Hobbyist programmer. Linux enthusiast. Self-hoster.
-I build small tools, run my own infrastructure,
-and occasionally over-engineer things for fun.
-
-nihar@nimory:~$ cat stack
-
-code       Python · Shell · Java · Go
-systems    Linux · Docker · PostgreSQL · Redis
-homelab    Caddy · Tailscale · Nextcloud · Immich
-ai         Ollama · local LLMs · Nimo
-
-nihar@nimory:~$ ls projects/
-
-rynz/      static site generator
-nimo/      personal AI assistant
-nimory/    homelab & personal infrastructure
-
-nihar@nimory:~$ cat /etc/motd
-
-🌐  https://nih.ar
-🏠  https://home.nihars.com
-💻  https://gitlab.com/niharokz
 ```
 
-*Building things to understand how they work.*
+# Nihar Samantaray
+
+**Developer · Self-hoster · Hobbyist Systems Programmer**
+
+I build small tools, automate boring things, and run a tiny corner of the internet from my homelab.
+
+### Things I build
+
+| | |
+|---|---|
+| **[Bezel](https://gitlab.com/niharokz/bezel)** | a homelab dashboard you turn, not scroll |
+| **[Omnimo](https://gitlab.com/niharokz/omnimo)** | a self-hosted AI companion on Telegram |
+| **[Kronos](https://gitlab.com/niharokz/kronos)** | a small job scheduler for a homelab |
+| **[Mnemostxt](https://gitlab.com/niharokz/mnemostxt)** | just a notepad, on Linux, Windows, Android and the web |
+| **[Natlas](https://gitlab.com/niharokz/natlas)** | personal lists over plain YAML files |
+| **[Arthik](https://gitlab.com/niharokz/arthik)** | personal finance over plain YAML files |
+| **[Rynz](https://rynz.de)** | a small static site generator |
+| **[NSS](https://niharokz.gitlab.io/nss/)** | classless CSS, about 7 KB |
+
+My homelab is **[NIMORY](https://home.nihars.com)**, my corner of the web is **[nih.ar](https://nih.ar)**.
+
+```text
+~/stack
+├── code       → Python · Shell · Java · Go
+├── infra      → Linux · Docker · PostgreSQL · Redis
+├── network    → Tailscale · Caddy · Cloudflare
+└── ai         → Ollama · Omnimo
+
+$ find me
+web      → nih.ar
+work     → gitlab.com/niharokz     (issues and ideas are welcome here)
+copies   → github.com/niharokz · codeberg.org/niharokz
+```
+
+> build · break · learn · repeat
